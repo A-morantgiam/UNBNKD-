@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "UNBNKD - Decentralized Banking Protocol",
+  description: "Banking for everyone, everywhere. No banks, no borders, just finance.",
 };
 
 export default function RootLayout({
